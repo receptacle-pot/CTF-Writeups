@@ -1,5 +1,3 @@
-# CTF-Writeups
-
 ## CTF Competition Rankings (2026)
 
 | Rank | CTF Name | Year |
