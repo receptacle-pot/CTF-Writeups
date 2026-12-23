@@ -2,6 +2,7 @@
 
 | Rank | CTF Name | Year |
 |:---:|:---:|:---:|
+| - | TCS HackQuest 11 | 2026|
 | 20 | FooBar CTF | 2026 |
 | 66 | RSTCON CTF | 2026 |
 | 117 | cruXipher | 2026 |
