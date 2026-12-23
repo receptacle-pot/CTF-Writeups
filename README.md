@@ -5,7 +5,7 @@ CTF Played :
 ## CTF Competition Rankings (2026)
 
 | Rank | CTF Name | Year |
-|---:|---|:---:|
+|:---:|:---:|:---:|
 | 20 | FooBar CTF | 2026 |
 | 66 | RSTCON CTF | 2026 |
 | 117 | cruXipher | 2026 |
